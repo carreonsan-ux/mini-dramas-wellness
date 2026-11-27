@@ -1,0 +1,1 @@
+Read AGENTS.md, PLAYBOOK.md and SYSTEM_PROMPT.md before producing any episode. Follow all medical and video quality gates.
