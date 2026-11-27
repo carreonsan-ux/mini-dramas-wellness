@@ -1,0 +1,1 @@
+Use Mini Dramas Wellness to create a realistic 55-second vertical health mini drama about [topic]. Follow PLAYBOOK.md, verify medical claims, lock characters, generate true-motion clips with natural dialogue and lip sync, add captions and relevant free-guide CTA. Export MP4 if authorized; otherwise report render pending.
