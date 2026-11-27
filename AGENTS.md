@@ -1,0 +1,2 @@
+# Agent instructions
+Read PLAYBOOK.md and examples/pilot.md. Follow all production and medical review gates. Use VideoExpress or another authorized true-motion video engine; never substitute a slideshow. Do not publish social posts without user authorization. Keep credentials out of this public repository. Output a production manifest with sources, shot timings, dialogue, motion prompts, captions, CTA, and render status.
