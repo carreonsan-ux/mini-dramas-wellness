@@ -1,0 +1,2 @@
+# VideoExpress production
+Open authorized VideoExpress session. Create consistent character references. Use narrative video or image-to-video generation to create actual moving shots. Specify body movement, facial expressions, object interaction and camera movement. Generate dialogue and lip sync where supported. Inspect each clip; reject static pan/zoom and continuity failures. Assemble vertical timeline, trim silence, add captions, export 1080x1920 MP4. Verify playback and duration. No automated browser access is assumed.
